@@ -1,0 +1,23 @@
+.parol{
+    background-color: rgb(70, 69, 69); color: yellow; margin: 5px; border-radius: 15px;
+}
+
+
+img{
+    width: 52px; height: 52px; border: 3px solid yellow; margin: 10px 0px 0px 10px;
+}
+
+
+.Paris{
+    color: white; margin: 8px 10px; border: 2px solid yellow; border-radius: 5px;
+}
+
+
+.yellow{
+    width: 52px; height: 52px; border: 3px solid yellow; margin: 10px 0px 0px 10px;
+}
+
+
+.green{
+    color: white; margin: 8px 10px; border: 2px solid yellow; border-radius: 5px;
+}
